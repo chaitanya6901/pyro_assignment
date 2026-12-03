@@ -1,4 +1,4 @@
-# Python bytecode & cache
+# Python cache & compiled files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -8,8 +8,12 @@ __pycache__/
 venv/
 env/
 
-# IDEs & OS files
+# IDE & OS metadata
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Temporary Office lock files
+~$*.docx
+~$*.xlsx
