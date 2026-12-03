@@ -21,9 +21,11 @@ This repository contains my submission for the Pyro Telecom Signalling & OTA Dat
 ```bash
 pip install pandas matplotlib
 python ota.py
+```
+
 
 ### SQL Queries (ota_analysis.sql)
-**Run ota_analysis.sql in MySQL 8.0+ to create the OTA_REPORT table, load the sample data, and execute queries Q8–Q11.
+Run ota_analysis.sql in MySQL 8.0+ to create the OTA_REPORT table, load the sample data, and execute queries Q8–Q11.
 
 ## Sources and tools
 
